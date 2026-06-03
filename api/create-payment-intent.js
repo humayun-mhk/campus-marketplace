@@ -12,6 +12,15 @@ module.exports = async function handler(req, res) {
     return;
   }
 
+  if (req.method === "GET") {
+    sendJson(res, 200, {
+      ok: true,
+      endpoint: "/api/create-payment-intent",
+      method: "POST",
+    });
+    return;
+  }
+
   if (req.method !== "POST") {
     sendJson(res, 405, {error: "Method not allowed."});
     return;
