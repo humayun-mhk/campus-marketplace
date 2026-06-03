@@ -1,0 +1,12 @@
+{
+  "name": "campus-marketplace-stripe-backend",
+  "version": "1.0.0",
+  "description": "Vercel Serverless Stripe backend for Campus Marketplace.",
+  "private": true,
+  "engines": {
+    "node": "20.x"
+  },
+  "dependencies": {
+    "stripe": "^17.5.0"
+  }
+}
