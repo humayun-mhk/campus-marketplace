@@ -34,7 +34,7 @@ class StripePaymentService {
 
   static const _defaultBackendBaseUrl = String.fromEnvironment(
     'STRIPE_BACKEND_BASE_URL',
-    defaultValue: 'https://YOUR-VERCEL-PROJECT.vercel.app/api',
+    defaultValue: 'https://campus-marketplace-sandy.vercel.app/api',
   );
 
   final http.Client _client;
